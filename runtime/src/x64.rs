@@ -25,7 +25,7 @@ use crate::relocations::SimpleRelocation;
 /// The x64 architecure doesn't have special relocation encodings.
 pub type X64Relocation = SimpleRelocation;
 
-/// An x64 Assembler. This is aliased here for backwards compatability.
+/// An x64 Assembler. This is aliased here for backwards compatibility.
 pub type Assembler = crate::Assembler<X64Relocation>;
 /// An x64 AssemblyModifier. This is aliased here for backwards compatability.
 pub type AssemblyModifier<'a> = crate::Modifier<'a, X64Relocation>;
